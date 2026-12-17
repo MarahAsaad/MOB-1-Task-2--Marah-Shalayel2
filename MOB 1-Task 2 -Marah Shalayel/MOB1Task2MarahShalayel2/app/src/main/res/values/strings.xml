@@ -1,0 +1,28 @@
+<resources>
+    <string name="app_name">Module 3 Hub</string>
+
+    <string name="tab_dice">Dice</string>
+    <string name="tab_lemon">Lemonade</string>
+    <string name="tab_tip">Tip</string>
+    <string name="tab_affirm">Affirmations</string>
+    <string name="tab_courses">Courses</string>
+
+    <string name="roll_button">Roll</string>
+    <string name="lemon_select">Tap the lemon tree to select a lemon</string>
+    <string name="lemon_squeeze">Keep tapping the lemon to squeeze it</string>
+    <string name="lemon_drink">Tap the lemonade to drink it</string>
+    <string name="lemon_restart">Tap the empty glass to start again</string>
+
+    <string name="cost_of_service">Cost of Service</string>
+    <string name="tip_percentage">Tip Percentage (%)</string>
+    <string name="round_up_tip">Round up tip?</string>
+    <string name="tip_amount">Tip Amount: %1$s</string>
+
+    <string name="affirmation1">I am capable of doing difficult things.</string>
+    <string name="affirmation2">Every small step moves me forward.</string>
+    <string name="affirmation3">Consistency turns effort into progress.</string>
+
+    <string name="topic_android">Android Basics</string>
+    <string name="topic_design">UI/UX Design</string>
+    <string name="lessons_count">%1$d Lessons</string>
+</resources>

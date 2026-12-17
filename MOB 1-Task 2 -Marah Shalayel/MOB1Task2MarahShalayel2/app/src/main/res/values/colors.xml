@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- ألوان أساسية -->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- ألوان النرد (Dice) -->
+    <color name="dice_bg">#F4F6F8</color>
+    <color name="dice_dot">#1E293B</color>
+
+    <!-- ألوان العبارات (Affirmations) -->
+    <color name="affirm_one_bg">#E0F2FE</color>
+    <color name="affirm_one_circle">#0284C7</color>
+
+    <color name="affirm_two_bg">#FEF3C7</color>
+    <color name="affirm_two_step">#D97706</color>
+    <color name="affirm_two_star">#F59E0B</color>
+
+    <color name="affirm_three_bg">#DCFCE7</color>
+    <color name="affirm_three_stem">#16A34A</color>
+    <color name="affirm_three_leaf_dark">#22C55E</color>
+    <color name="affirm_three_leaf_light">#4ADE80</color>
+
+    <!-- ألوان الكورسات (Courses) -->
+    <color name="course_android_bg">#E8F5E9</color>
+    <color name="course_android_main">#2E7D32</color>
+
+    <color name="course_design_bg">#F3E8FF</color>
+    <color name="course_design_main">#7E22CE</color>
+    <color name="course_design_light">#C084FC</color>
+</resources>
